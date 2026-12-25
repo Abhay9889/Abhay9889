@@ -107,20 +107,7 @@
 <!-- 06 / LIVE GITHUB TELEMETRY -->
 <p align="left"><sub><code>06 / LIVE GITHUB TELEMETRY</code></sub></p>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Abhay9889&show_icons=true&hide_border=true&bg_color=0e1017&title_color=ff6a2b&icon_color=f7c089&text_color=d6d4cf&ring_color=ff6a2b" alt="Abhay9889 GitHub Stats" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com?user=Abhay9889&theme=dark&hide_border=true&background=0E1017&stroke=252936&ring=FF6A2B&fire=FF6A2B&currStreakLabel=F7C089&sideLabels=D6D4CF&dates=A6AAB5&currStreakNum=F6F4EF&sideNums=F6F4EF" alt="Abhay9889 Contribution Streak" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhay9889&bg_color=0e1017&color=d6d4cf&line=ff6a2b&point=f7c089&area=true&area_color=ff6a2b&hide_border=true&radius=12" alt="Abhay9889 Contribution Activity Graph" width="100%" />
+<img src="https://streak-stats.demolab.com?user=Abhay9889&theme=dark&hide_border=true&background=0E1017&stroke=252936&ring=FF6A2B&fire=FF6A2B&currStreakLabel=F7C089&sideLabels=D6D4CF&dates=A6AAB5&currStreakNum=F6F4EF&sideNums=F6F4EF" alt="Abhay9889 Contribution Streak" width="100%" />
 
 <br /><br />
 
