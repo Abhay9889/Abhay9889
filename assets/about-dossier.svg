@@ -1,0 +1,578 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="System and Journey Topology — V5 Visual Blueprint">
+  <title>Abhay Singh Yadav — System &amp; Journey Topology</title>
+  <defs>
+    <clipPath id="bpClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="24"/>
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="48%" stop-color="#0d1018"/>
+      <stop offset="100%" stop-color="#08090e"/>
+    </linearGradient>
+
+    <radialGradient id="diagAuraL" cx="14%" cy="22%" r="46%">
+      <stop offset="0%" stop-color="#ff6a2b" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#ffc078" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08090e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="diagAuraR" cx="86%" cy="76%" r="48%">
+      <stop offset="0%" stop-color="#83a8ff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#c8d6f0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08090e" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="chipAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6a2b" stop-opacity="0.26"/>
+      <stop offset="46%" stop-color="#83a8ff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#c8d6f0" stroke-opacity="0.04" stroke-width="0.6"/>
+      <circle cx="0" cy="0" r="0.7" fill="#c8d6f0" fill-opacity="0.10"/>
+    </pattern>
+
+    <linearGradient id="outerRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc078" stop-opacity="0.46"/>
+      <stop offset="32%" stop-color="#eef3fc" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#eef3fc" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#83a8ff" stop-opacity="0.44"/>
+    </linearGradient>
+
+    <linearGradient id="topLaser" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6a2b" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#ffe8cc" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#83a8ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141926" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#0c0f17" stop-opacity="0.90"/>
+    </linearGradient>
+
+    <linearGradient id="busGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#83a8ff" stop-opacity="0.48"/>
+      <stop offset="40%" stop-color="#c8d6f0" stop-opacity="0.58"/>
+      <stop offset="76%" stop-color="#ff7a38" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#83a8ff" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <linearGradient id="hexMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e3850"/>
+      <stop offset="55%" stop-color="#161c2b"/>
+      <stop offset="100%" stop-color="#0d1019"/>
+    </linearGradient>
+    <linearGradient id="hexActive" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#542818"/>
+      <stop offset="52%" stop-color="#26140f"/>
+      <stop offset="100%" stop-color="#120c0c"/>
+    </linearGradient>
+
+    <linearGradient id="radarPoly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6a2b" stop-opacity="0.48"/>
+      <stop offset="46%" stop-color="#ffc078" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#83a8ff" stop-opacity="0.40"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc078" stop-opacity="0.42"/>
+      <stop offset="58%" stop-color="#83a8ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#83a8ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="chipOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#404c6a"/>
+      <stop offset="48%" stop-color="#1a2030"/>
+      <stop offset="100%" stop-color="#0d1018"/>
+    </linearGradient>
+    <linearGradient id="chipDie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181e2c"/>
+      <stop offset="50%" stop-color="#0c0f17"/>
+      <stop offset="100%" stop-color="#151926"/>
+    </linearGradient>
+    <linearGradient id="asyMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#c8d6f0"/>
+      <stop offset="100%" stop-color="#7c8dab"/>
+    </linearGradient>
+
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#eef3fc" stop-opacity="0.055"/>
+      <stop offset="54%" stop-color="#ffc078" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glowCopper" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowIce" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; }
+      .eyebrow { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
+      .nodeYr { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+      .nodeLbl { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #eef3fc; letter-spacing: 0.3px; }
+      .axisLbl { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; font-size: 8.6px; font-weight: 700; letter-spacing: 0.7px; fill: #c8d2e6; }
+      .modTitle { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; fill: #eef3fc; }
+      .modTag { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; font-size: 8.8px; font-weight: 700; letter-spacing: 0.8px; fill: #c4cde0; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bpClip)">
+    <rect width="1200" height="440" fill="url(#bgGrad)"/>
+    <rect width="1200" height="440" fill="url(#diagAuraL)"/>
+    <rect width="1200" height="440" fill="url(#diagAuraR)"/>
+    <rect width="1200" height="440" fill="url(#bpGrid)"/>
+
+    <!-- Rising ambient ember / slate motes -->
+    <g>
+      <circle cx="96" cy="422" r="1.4" fill="#ffc078" opacity="0">
+        <animate attributeName="cy" values="428;220;28" dur="7.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.54;0" dur="7.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="340" cy="422" r="1.3" fill="#83a8ff" opacity="0">
+        <animate attributeName="cy" values="428;210;32" dur="8.4s" begin="-2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.48;0" dur="8.4s" begin="-2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="600" cy="422" r="1.6" fill="#ff7a38" opacity="0">
+        <animate attributeName="cy" values="428;214;24" dur="6.8s" begin="-1.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0" dur="6.8s" begin="-1.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="880" cy="422" r="1.4" fill="#ffc078" opacity="0">
+        <animate attributeName="cy" values="428;204;36" dur="7.9s" begin="-3.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.50;0" dur="7.9s" begin="-3.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1110" cy="422" r="1.3" fill="#b6ceff" opacity="0">
+        <animate attributeName="cy" values="428;218;30" dur="8.1s" begin="-4.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.46;0" dur="8.1s" begin="-4.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- HEADER BAR -->
+    <g transform="translate(38, 28)">
+      <line x1="0" y1="6" x2="22" y2="6" stroke="#ff6a2b" stroke-width="1.6"/>
+      <text x="31" y="9.5" class="eyebrow" fill="#ffc078">01 / SYSTEM &amp; JOURNEY TOPOLOGY</text>
+    </g>
+    <g transform="translate(1018, 20)">
+      <rect width="144" height="24" rx="12" fill="#141926" stroke="#c8d6f0" stroke-opacity="0.30" stroke-width="0.9"/>
+      <circle cx="14" cy="12" r="2.6" fill="#ff6a2b" filter="url(#glowCopper)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="15.5" class="mono" font-size="9.2" font-weight="700" letter-spacing="1.2" fill="#e2ebfa">VISUAL BLUEPRINT</text>
+    </g>
+
+    <!-- ==========================================================
+         UPPER ZONE: ANIMATED SIGNAL-FLOW JOURNEY PIPELINE (6 UNIQUE VFX ICONS)
+         ========================================================== -->
+    <rect x="38" y="58" width="1124" height="146" rx="16" fill="url(#panelBg)" stroke="#c8d6f0" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="58" y="79" class="mono" font-size="8.8" font-weight="700" letter-spacing="1.6" fill="#a2b2d0">SIGNAL-FLOW TIMELINE  ·  2021 → 2027</text>
+
+    <!-- Dual-rail PCB signal bus -->
+    <g fill="none">
+      <path d="M 132 117 C 195 117, 256 101, 319 101 C 382 101, 443 117, 506 117 C 569 117, 631 101, 694 101 C 757 101, 818 117, 881 117 C 944 117, 1005 101, 1068 101"
+            stroke="url(#busGrad)" stroke-width="1.35" stroke-opacity="0.62"/>
+      <path d="M 132 127 C 195 127, 256 111, 319 111 C 382 111, 443 127, 506 127 C 569 127, 631 111, 694 111 C 757 111, 818 127, 881 127 C 944 127, 1005 111, 1068 111"
+            stroke="#c8d6f0" stroke-width="0.85" stroke-opacity="0.26" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- Continuous racing light packets -->
+    <circle r="3.1" fill="#ffc078" filter="url(#glowCopper)">
+      <animateMotion path="M 132 117 C 195 117, 256 101, 319 101 C 382 101, 443 117, 506 117 C 569 117, 631 101, 694 101 C 757 101, 818 117, 881 117 C 944 117, 1005 101, 1068 101" dur="4.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.7" fill="#b6ceff" filter="url(#glowIce)">
+      <animateMotion path="M 132 127 C 195 127, 256 111, 319 111 C 382 111, 443 127, 506 127 C 569 127, 631 111, 694 111 C 757 111, 818 127, 881 127 C 944 127, 1005 111, 1068 111" dur="4.0s" begin="-2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.4" fill="#ff6a2b" filter="url(#glowCopper)">
+      <animateMotion path="M 132 117 C 195 117, 256 101, 319 101 C 382 101, 443 117, 506 117 C 569 117, 631 101, 694 101 C 757 101, 818 117, 881 117 C 944 117, 1005 101, 1068 101" dur="4.0s" begin="-1.3s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- HEX 1: 2021 PCM — Spinning Dual-Tilt Atom Orbitals + Orbiting Electrons -->
+    <g transform="translate(132, 122)">
+      <polygon points="0,-27 23.4,-13.5 23.4,13.5 0,27 -23.4,13.5 -23.4,-13.5" fill="url(#hexMetal)" stroke="#83a8ff" stroke-opacity="0.68" stroke-width="1.3"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.2s" repeatCount="indefinite"/>
+        <ellipse rx="13.5" ry="5" fill="none" stroke="#b6ceff" stroke-width="1.05" transform="rotate(-32)"/>
+        <circle cx="11.4" cy="-7" r="1.8" fill="#ffc078" filter="url(#glowCopper)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4.1s" repeatCount="indefinite"/>
+        <ellipse rx="13.5" ry="5" fill="none" stroke="#83a8ff" stroke-width="1.05" transform="rotate(32)"/>
+        <circle cx="-11.4" cy="-7" r="1.8" fill="#b6ceff" filter="url(#glowIce)"/>
+      </g>
+      <circle r="3.1" fill="#ffe8cc" filter="url(#glowCopper)">
+        <animate attributeName="r" values="2.5;3.8;2.5" dur="2.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="45" text-anchor="middle" class="nodeYr" fill="#83a8ff">2021</text>
+      <text x="0" y="61" text-anchor="middle" class="nodeLbl">PCM</text>
+    </g>
+
+    <!-- HEX 2: 2023 LPU · CSE — Levitating Mortarboard + Swinging Copper Tassel + Gold Spark -->
+    <g transform="translate(319, 106)">
+      <polygon points="0,-27 23.4,-13.5 23.4,13.5 0,27 -23.4,13.5 -23.4,-13.5" fill="url(#hexMetal)" stroke="#ffc078" stroke-opacity="0.72" stroke-width="1.3"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-1.8;0,1.8;0,-1.8" dur="3.4s" repeatCount="indefinite"/>
+        <polygon points="0,-8.5 13,-2.5 0,3.5 -13,-2.5" fill="#2b354d" stroke="#ffc078" stroke-width="1.25" stroke-linejoin="round"/>
+        <path d="M-6.2,1 V6.5 C-6.2,8.5 6.2,8.5 6.2,6.5 V1" fill="none" stroke="#ffc078" stroke-width="1.15" stroke-linecap="round"/>
+        <g transform="translate(12, -2)">
+          <animateTransform attributeName="transform" type="rotate" values="-16 0 0;16 0 0;-16 0 0" dur="2.4s" repeatCount="indefinite" additive="sum"/>
+          <line x1="0" y1="0" x2="0" y2="8.5" stroke="#ff6a2b" stroke-width="1.3" stroke-linecap="round"/>
+          <circle cx="0" cy="9.5" r="1.6" fill="#ffe8cc"/>
+        </g>
+      </g>
+      <!-- Tiny rising gold spark -->
+      <circle cx="0" cy="-8" r="1.4" fill="#ffe8cc" opacity="0">
+        <animate attributeName="cy" values="-6;-22" dur="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.95;0" dur="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="45" text-anchor="middle" class="nodeYr" fill="#ffc078">2023</text>
+      <text x="0" y="61" text-anchor="middle" class="nodeLbl">LPU · CSE</text>
+    </g>
+
+    <!-- HEX 3: 2025 C++ / DSA — Live Binary Tree Traversal -->
+    <g transform="translate(506, 122)">
+      <polygon points="0,-27 23.4,-13.5 23.4,13.5 0,27 -23.4,13.5 -23.4,-13.5" fill="url(#hexMetal)" stroke="#c8d6f0" stroke-opacity="0.68" stroke-width="1.3"/>
+      <!-- Tree branches -->
+      <line x1="0" y1="-8" x2="-9" y2="6" stroke="#83a8ff" stroke-opacity="0.55" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" values="0.3;1;0.3;0.3" keyTimes="0;0.3;0.55;1" dur="2.4s" repeatCount="indefinite"/>
+      </line>
+      <line x1="0" y1="-8" x2="9" y2="6" stroke="#ff9658" stroke-opacity="0.55" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" values="0.3;0.3;1;0.3" keyTimes="0;0.45;0.75;1" dur="2.4s" repeatCount="indefinite"/>
+      </line>
+      <!-- Traversal data beads -->
+      <circle r="1.9" fill="#b6ceff" filter="url(#glowIce)">
+        <animateMotion path="M 0 -8 L -9 6" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="1.9" fill="#ffc078" filter="url(#glowCopper)">
+        <animateMotion path="M 0 -8 L 9 6" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Nodes sequentially glowing -->
+      <circle cx="0" cy="-8" r="3.4" fill="#83a8ff">
+        <animate attributeName="r" values="4.1;2.9;2.9;4.1" keyTimes="0;0.25;0.85;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-9" cy="6" r="3.0" fill="#ffc078">
+        <animate attributeName="r" values="2.6;4.0;2.6;2.6" keyTimes="0;0.38;0.65;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="9" cy="6" r="3.0" fill="#ff6a2b">
+        <animate attributeName="r" values="2.6;2.6;4.0;2.6" keyTimes="0;0.62;0.82;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="45" text-anchor="middle" class="nodeYr" fill="#c8d6f0">2025</text>
+      <text x="0" y="61" text-anchor="middle" class="nodeLbl">C++ / DSA</text>
+    </g>
+
+    <!-- HEX 4: 2025+ SPRING · API — Cascading Server LEDs + Vertical Cyan Scanline -->
+    <g transform="translate(694, 106)">
+      <polygon points="0,-27 23.4,-13.5 23.4,13.5 0,27 -23.4,13.5 -23.4,-13.5" fill="url(#hexMetal)" stroke="#83a8ff" stroke-opacity="0.74" stroke-width="1.3"/>
+      <rect x="-11" y="-10.5" width="22" height="5.5" rx="1.4" fill="#232c44" stroke="#83a8ff" stroke-width="0.9"/>
+      <rect x="-11" y="-2.8" width="22" height="5.5" rx="1.4" fill="#232c44" stroke="#c8d6f0" stroke-width="0.9"/>
+      <rect x="-11" y="4.9" width="22" height="5.5" rx="1.4" fill="#232c44" stroke="#ffc078" stroke-width="0.9"/>
+      <!-- Cascading blinking LEDs -->
+      <circle cx="-6.8" cy="-7.8" r="1.2" fill="#83a8ff"><animate attributeName="opacity" values="1;0.2;0.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="-6.8" cy="0" r="1.2" fill="#eef3fc"><animate attributeName="opacity" values="0.2;1;0.2;0.2" dur="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="-6.8" cy="7.6" r="1.2" fill="#ff6a2b"><animate attributeName="opacity" values="0.2;0.2;1;0.2" dur="1.5s" repeatCount="indefinite"/></circle>
+      <line x1="-2" y1="-7.8" x2="7.5" y2="-7.8" stroke="#83a8ff" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="-2" y1="0" x2="5.5" y2="0" stroke="#c8d6f0" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="-2" y1="7.6" x2="7.5" y2="7.6" stroke="#ffc078" stroke-opacity="0.55" stroke-width="1"/>
+      <!-- Sweeping vertical cyan read/write scanline -->
+      <line x1="-11" y1="-12" x2="-11" y2="12" stroke="#99dcff" stroke-width="1.3" filter="url(#glowIce)">
+        <animate attributeName="x1" values="-11;11;-11" dur="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="x2" values="-11;11;-11" dur="2.1s" repeatCount="indefinite"/>
+      </line>
+      <text x="0" y="45" text-anchor="middle" class="nodeYr" fill="#83a8ff">2025+</text>
+      <text x="0" y="61" text-anchor="middle" class="nodeLbl">SPRING · API</text>
+    </g>
+
+    <!-- HEX 5: 2026 EDUCIRCLE AI — Morphing Amber Wave + Halo + 2 Orbiting Micro Sparks -->
+    <g transform="translate(881, 122)">
+      <polygon points="0,-29 25,-14.5 25,14.5 0,29 -25,14.5 -25,-14.5" fill="none" stroke="#ff6a2b" stroke-width="1.3">
+        <animateTransform attributeName="transform" type="scale" values="1;1.40" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.82;0" dur="2.2s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="0,-28 24.2,-14 24.2,14 0,28 -24.2,14 -24.2,-14" fill="url(#hexActive)" stroke="#ff8a4c" stroke-width="1.8" filter="url(#glowCopper)"/>
+      <!-- Morphing amber neural wave -->
+      <path fill="none" stroke="#ffe8cc" stroke-width="1.8" stroke-linecap="round"
+            d="M -13 0 Q -6.5 -10 0 0 T 13 0">
+        <animate attributeName="d"
+          values="M -13 0 Q -6.5 -10 0 0 T 13 0;M -13 0 Q -6.5 10 0 0 T 13 0;M -13 0 Q -6.5 -10 0 0 T 13 0"
+          dur="1.5s" repeatCount="indefinite"/>
+      </path>
+      <!-- 2 orbiting micro sparks -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.6s" repeatCount="indefinite"/>
+        <circle cx="17" cy="0" r="1.9" fill="#ffc078" filter="url(#glowCopper)"/>
+        <circle cx="-17" cy="0" r="1.7" fill="#ffe8cc" filter="url(#glowCopper)"/>
+      </g>
+      <text x="0" y="45" text-anchor="middle" class="nodeYr" fill="#ff9658">2026 · LIVE</text>
+      <text x="0" y="61" text-anchor="middle" class="nodeLbl" fill="#ffe8cc">EDUCIRCLE AI</text>
+    </g>
+
+    <!-- HEX 6: 2027 ENGINEER — Rotating Precision Target Crosshair + Thruster Spark -->
+    <g transform="translate(1068, 106)">
+      <polygon points="0,-27 23.4,-13.5 23.4,13.5 0,27 -23.4,13.5 -23.4,-13.5" fill="#10141f" stroke="#c8d6f0" stroke-opacity="0.62" stroke-width="1.25" stroke-dasharray="4 3"/>
+      <!-- Rotating precision crosshair -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+        <circle r="10.5" fill="none" stroke="#83a8ff" stroke-opacity="0.72" stroke-width="1.05" stroke-dasharray="8 4"/>
+        <path d="M 0 -14 L 0 -7 M 0 7 L 0 14 M -14 0 L -7 0 M 7 0 L 14 0" stroke="#c8d6f0" stroke-width="1.15" stroke-linecap="round"/>
+      </g>
+      <!-- Tiny upward arrow/rocket + flickering thruster spark -->
+      <path d="M 0 -6 L 4 2 L -4 2 Z" fill="#ffc078"/>
+      <polygon points="-2,2 2,2 0,9" fill="#ff6a2b" filter="url(#glowCopper)">
+        <animate attributeName="points" values="-2,2 2,2 0,7;-2.6,2 2.6,2 0,11;-2,2 2,2 0,7" dur="0.45s" repeatCount="indefinite"/>
+      </polygon>
+      <text x="0" y="45" text-anchor="middle" class="nodeYr" fill="#b6ceff">2027</text>
+      <text x="0" y="61" text-anchor="middle" class="nodeLbl">ENGINEER</text>
+    </g>
+
+    <!-- ==========================================================
+         LOWER ZONE: LIVE PCB SIGNAL TRACES
+         ========================================================== -->
+    <g fill="none">
+      <path d="M 526 298 L 410 298" stroke="#ffc078" stroke-opacity="0.34" stroke-width="1.3"/>
+      <path d="M 526 320 L 410 320" stroke="#83a8ff" stroke-opacity="0.42" stroke-width="1.4"/>
+      <path d="M 526 342 L 410 342" stroke="#c8d6f0" stroke-opacity="0.28" stroke-width="1.2"/>
+    </g>
+    <circle r="2.6" fill="#ffc078" filter="url(#glowCopper)"><animateMotion path="M 526 298 L 410 298" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle r="2.6" fill="#83a8ff" filter="url(#glowIce)"><animateMotion path="M 410 320 L 526 320" dur="2.1s" repeatCount="indefinite"/></circle>
+
+    <g fill="none">
+      <path d="M 674 298 L 732 298 L 758 249 L 800 249" stroke="#ff7a38" stroke-opacity="0.40" stroke-width="1.35"/>
+      <path d="M 674 312 L 740 312 L 764 296 L 800 296" stroke="#83a8ff" stroke-opacity="0.40" stroke-width="1.35"/>
+      <path d="M 674 328 L 740 328 L 764 343 L 800 343" stroke="#ffc078" stroke-opacity="0.40" stroke-width="1.35"/>
+      <path d="M 674 342 L 732 342 L 758 390 L 800 390" stroke="#c8d6f0" stroke-opacity="0.36" stroke-width="1.35"/>
+    </g>
+    <circle r="2.5" fill="#ff6a2b" filter="url(#glowCopper)"><animateMotion path="M 674 298 L 732 298 L 758 249 L 800 249" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle r="2.5" fill="#83a8ff" filter="url(#glowIce)"><animateMotion path="M 674 312 L 740 312 L 764 296 L 800 296" dur="2.2s" begin="-0.6s" repeatCount="indefinite"/></circle>
+    <circle r="2.5" fill="#ffc078" filter="url(#glowCopper)"><animateMotion path="M 674 328 L 740 328 L 764 343 L 800 343" dur="2.0s" begin="-1.1s" repeatCount="indefinite"/></circle>
+    <circle r="2.4" fill="#eef3fc" filter="url(#glowIce)"><animateMotion path="M 674 342 L 732 342 L 758 390 L 800 390" dur="2.4s" begin="-0.4s" repeatCount="indefinite"/></circle>
+
+    <!-- ==========================================================
+         LEFT MODULE: 6-AXIS HEXAGONAL CAPABILITY RADAR
+         ========================================================== -->
+    <g>
+      <rect x="38" y="222" width="372" height="196" rx="16" fill="url(#panelBg)" stroke="#c8d6f0" stroke-opacity="0.14" stroke-width="1"/>
+      <text x="58" y="242" class="mono" font-size="8.8" font-weight="700" letter-spacing="1.6" fill="#a2b2d0">HEX CAPABILITY RADAR</text>
+
+      <!-- Tiny live readout bar ticks top-right -->
+      <g transform="translate(352, 234)">
+        <rect x="0" y="3" width="3" height="6" rx="1" fill="#83a8ff"><animate attributeName="height" values="4;9;4" dur="1.1s" repeatCount="indefinite"/></rect>
+        <rect x="6" y="1" width="3" height="8" rx="1" fill="#ffc078"><animate attributeName="height" values="8;3;8" dur="1.4s" repeatCount="indefinite"/></rect>
+        <rect x="12" y="2" width="3" height="7" rx="1" fill="#ff6a2b"><animate attributeName="height" values="5;9;5" dur="0.9s" repeatCount="indefinite"/></rect>
+        <rect x="18" y="4" width="3" height="5" rx="1" fill="#c8d6f0"><animate attributeName="height" values="9;4;9" dur="1.2s" repeatCount="indefinite"/></rect>
+      </g>
+
+      <g transform="translate(224, 326)">
+        <!-- Counter-rotating outer vernier degree ring -->
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+          <circle r="59" fill="none" stroke="#83a8ff" stroke-opacity="0.24" stroke-width="0.85" stroke-dasharray="2 5.2"/>
+          <circle cx="59" cy="0" r="1.8" fill="#ffc078"/>
+          <circle cx="-59" cy="0" r="1.6" fill="#83a8ff"/>
+        </g>
+
+        <!-- Concentric hexagonal wire grids (100%, 75%, 50%, 25%) -->
+        <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="#0b0e16" fill-opacity="0.72" stroke="#c8d6f0" stroke-opacity="0.28" stroke-width="0.95"/>
+        <polygon points="0,-39 33.8,-19.5 33.8,19.5 0,39 -33.8,19.5 -33.8,-19.5" fill="none" stroke="#c8d6f0" stroke-opacity="0.16" stroke-width="0.8"/>
+        <polygon points="0,-26 22.5,-13 22.5,13 0,26 -22.5,13 -22.5,-13" fill="none" stroke="#c8d6f0" stroke-opacity="0.14" stroke-width="0.8"/>
+        <polygon points="0,-13 11.3,-6.5 11.3,6.5 0,13 -11.3,6.5 -11.3,-6.5" fill="none" stroke="#c8d6f0" stroke-opacity="0.12" stroke-width="0.75"/>
+
+        <!-- 6 radial axis spokes -->
+        <g stroke="#c8d6f0" stroke-opacity="0.18" stroke-width="0.75">
+          <line x1="0" y1="0" x2="0" y2="-52"/>
+          <line x1="0" y1="0" x2="45" y2="-26"/>
+          <line x1="0" y1="0" x2="45" y2="26"/>
+          <line x1="0" y1="0" x2="0" y2="52"/>
+          <line x1="0" y1="0" x2="-45" y2="26"/>
+          <line x1="0" y1="0" x2="-45" y2="-26"/>
+        </g>
+
+        <!-- Rotating radar sweep wedge -->
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.8s" repeatCount="indefinite"/>
+          <path d="M 0 0 L 0 -52 A 52 52 0 0 1 37 -37 Z" fill="url(#sweepGrad)"/>
+          <line x1="0" y1="0" x2="0" y2="-52" stroke="#ffc078" stroke-opacity="0.84" stroke-width="1.3"/>
+        </g>
+
+        <!-- Breathing 6-axis luminous filled capability polygon -->
+        <polygon fill="url(#radarPoly)" stroke="#ffc078" stroke-width="1.4"
+                 points="0,-47.8 39.6,-22.9 38.3,22.1 0,43.7 -38.7,22.4 -35.1,-20.3">
+          <animate attributeName="points"
+            values="0,-47.8 39.6,-22.9 38.3,22.1 0,43.7 -38.7,22.4 -35.1,-20.3;0,-50.2 41.4,-23.9 40.0,23.1 0,45.6 -40.5,23.4 -36.8,-21.2;0,-47.8 39.6,-22.9 38.3,22.1 0,43.7 -38.7,22.4 -35.1,-20.3"
+            dur="3.6s" repeatCount="indefinite"/>
+        </polygon>
+
+        <!-- Vertex nodes with staggered sonar ping flashes synchronized to 4.8s sweep -->
+        <g>
+          <circle cx="0" cy="-47.8" r="2.8" fill="#ff6a2b" filter="url(#glowCopper)"/>
+          <circle cx="0" cy="-47.8" r="2.8" fill="none" stroke="#ffe8cc" stroke-width="1">
+            <animate attributeName="r" values="2.8;9;2.8" keyTimes="0;0.14;1" dur="4.8s" begin="0s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.18;1" dur="4.8s" begin="0s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="39.6" cy="-22.9" r="2.8" fill="#83a8ff" filter="url(#glowIce)"/>
+          <circle cx="39.6" cy="-22.9" r="2.8" fill="none" stroke="#eef3fc" stroke-width="1">
+            <animate attributeName="r" values="2.8;9;2.8" keyTimes="0;0.14;1" dur="4.8s" begin="0.8s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.18;1" dur="4.8s" begin="0.8s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="38.3" cy="22.1" r="2.8" fill="#ffc078" filter="url(#glowCopper)"/>
+          <circle cx="38.3" cy="22.1" r="2.8" fill="none" stroke="#ffe8cc" stroke-width="1">
+            <animate attributeName="r" values="2.8;9;2.8" keyTimes="0;0.14;1" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.18;1" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="0" cy="43.7" r="2.8" fill="#c8d6f0" filter="url(#glowIce)"/>
+          <circle cx="0" cy="43.7" r="2.8" fill="none" stroke="#eef3fc" stroke-width="1">
+            <animate attributeName="r" values="2.8;9;2.8" keyTimes="0;0.14;1" dur="4.8s" begin="2.4s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.18;1" dur="4.8s" begin="2.4s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="-38.7" cy="22.4" r="2.8" fill="#83a8ff" filter="url(#glowIce)"/>
+          <circle cx="-38.7" cy="22.4" r="2.8" fill="none" stroke="#eef3fc" stroke-width="1">
+            <animate attributeName="r" values="2.8;9;2.8" keyTimes="0;0.14;1" dur="4.8s" begin="3.2s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.18;1" dur="4.8s" begin="3.2s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="-35.1" cy="-20.3" r="2.8" fill="#eef3fc" filter="url(#glowIce)"/>
+          <circle cx="-35.1" cy="-20.3" r="2.8" fill="none" stroke="#ffc078" stroke-width="1">
+            <animate attributeName="r" values="2.8;9;2.8" keyTimes="0;0.14;1" dur="4.8s" begin="4.0s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.18;1" dur="4.8s" begin="4.0s" repeatCount="indefinite"/>
+          </circle>
+          <circle r="2.2" fill="#ffffff"/>
+        </g>
+
+        <!-- 6 crisp labeled axes -->
+        <text x="0" y="-65" text-anchor="middle" class="axisLbl">BACKEND <tspan fill="#ff9658">92%</tspan></text>
+        <text x="58" y="-26" text-anchor="start" class="axisLbl">AI / NLP <tspan fill="#83a8ff">88%</tspan></text>
+        <text x="58" y="31" text-anchor="start" class="axisLbl">RESEARCH <tspan fill="#ffc078">85%</tspan></text>
+        <text x="0" y="72" text-anchor="middle" class="axisLbl">SYSTEMS <tspan fill="#c8d6f0">84%</tspan></text>
+        <text x="-58" y="31" text-anchor="end" class="axisLbl"><tspan fill="#83a8ff">86%</tspan> DSA / C++</text>
+        <text x="-58" y="-26" text-anchor="end" class="axisLbl"><tspan fill="#eef3fc">78%</tspan> FRONTEND</text>
+      </g>
+    </g>
+
+    <!-- ==========================================================
+         CENTER MODULE: ANIMATED ASY. SILICON PROCESSOR DIE
+         ========================================================== -->
+    <g>
+      <rect x="432" y="222" width="336" height="196" rx="16" fill="url(#panelBg)" stroke="#c8d6f0" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="452" y="242" class="mono" font-size="8.8" font-weight="700" letter-spacing="1.6" fill="#a2b2d0">CORE ARCHITECTURE</text>
+
+      <circle cx="600" cy="322" r="80" fill="url(#chipAura)">
+        <animate attributeName="r" values="70;88;70" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <g transform="translate(600, 322)">
+        <g stroke="#ffc078" stroke-width="2" stroke-linecap="round">
+          <line x1="-48" y1="-56" x2="-48" y2="-66"/><line x1="-36" y1="-56" x2="-36" y2="-66"/><line x1="-24" y1="-56" x2="-24" y2="-66"/>
+          <line x1="-12" y1="-56" x2="-12" y2="-66"/><line x1="0" y1="-56" x2="0" y2="-66"/><line x1="12" y1="-56" x2="12" y2="-66"/>
+          <line x1="24" y1="-56" x2="24" y2="-66"/><line x1="36" y1="-56" x2="36" y2="-66"/><line x1="48" y1="-56" x2="48" y2="-66"/>
+          <line x1="-48" y1="56" x2="-48" y2="66"/><line x1="-36" y1="56" x2="-36" y2="66"/><line x1="-24" y1="56" x2="-24" y2="66"/>
+          <line x1="-12" y1="56" x2="-12" y2="66"/><line x1="0" y1="56" x2="0" y2="66"/><line x1="12" y1="56" x2="12" y2="66"/>
+          <line x1="24" y1="56" x2="24" y2="66"/><line x1="36" y1="56" x2="36" y2="66"/><line x1="48" y1="56" x2="48" y2="66"/>
+          <animate attributeName="stroke-opacity" values="0.40;0.96;0.40" dur="2.6s" repeatCount="indefinite"/>
+        </g>
+        <g stroke="#83a8ff" stroke-width="2" stroke-linecap="round">
+          <line x1="-68" y1="-34" x2="-78" y2="-34"/><line x1="-68" y1="-22" x2="-78" y2="-22"/><line x1="-68" y1="-10" x2="-78" y2="-10"/>
+          <line x1="-68" y1="2" x2="-78" y2="2"/><line x1="-68" y1="14" x2="-78" y2="14"/><line x1="-68" y1="26" x2="-78" y2="26"/>
+          <line x1="68" y1="-34" x2="78" y2="-34"/><line x1="68" y1="-22" x2="78" y2="-22"/><line x1="68" y1="-10" x2="78" y2="-10"/>
+          <line x1="68" y1="2" x2="78" y2="2"/><line x1="68" y1="14" x2="78" y2="14"/><line x1="68" y1="26" x2="78" y2="26"/>
+          <animate attributeName="stroke-opacity" values="0.94;0.38;0.94" dur="2.6s" repeatCount="indefinite"/>
+        </g>
+
+        <rect x="-68" y="-56" width="136" height="112" rx="14" fill="url(#chipOuter)" stroke="#eef3fc" stroke-opacity="0.48" stroke-width="1.3"/>
+        <rect x="-50" y="-39" width="100" height="78" rx="9" fill="url(#chipDie)" stroke="#ffc078" stroke-opacity="0.54" stroke-width="1"/>
+        <path d="M -42 -31 h 10 M -42 -31 v 10 M 42 -31 h -10 M 42 -31 v 10 M -42 31 h 10 M -42 31 v -10 M 42 31 h -10 M 42 31 v -10"
+              stroke="#83a8ff" stroke-opacity="0.40" stroke-width="0.9" fill="none"/>
+        <circle cx="-58" cy="-46" r="2.2" fill="#ff6a2b"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="58" cy="-46" r="2.2" fill="#83a8ff"/>
+        <circle cx="-58" cy="46" r="2.2" fill="#83a8ff"/>
+        <circle cx="58" cy="46" r="2.2" fill="#ffc078"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/></circle>
+
+        <text x="0" y="5" text-anchor="middle" class="sans" font-size="28" font-weight="800" letter-spacing="1.8" fill="url(#asyMetal)">ASY<tspan fill="#ff6a2b">.</tspan></text>
+        <text x="0" y="24" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" letter-spacing="2.2" fill="#a2b2d0">SYSTEM DIE</text>
+      </g>
+    </g>
+
+    <!-- ==========================================================
+         RIGHT MODULE: 4 VISUAL LIVE TELEMETRY OUTPUT NODES
+         ========================================================== -->
+    <g>
+      <rect x="790" y="222" width="372" height="196" rx="16" fill="url(#panelBg)" stroke="#c8d6f0" stroke-opacity="0.14" stroke-width="1"/>
+
+      <g transform="translate(800, 231)">
+        <rect width="352" height="36" rx="9" fill="#121723" stroke="#ff7a38" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="16" cy="18" r="3.4" fill="#ff6a2b" filter="url(#glowCopper)"><animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite"/></circle>
+        <text x="30" y="22" class="modTitle">JAVA / SPRING</text>
+        <path d="M 192 22 L 204 22 L 211 12 L 218 26 L 226 15 L 235 20 L 246 11 L 258 21 L 270 18 L 284 18"
+              fill="none" stroke="#ff9658" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90 22">
+          <animate attributeName="stroke-dashoffset" values="0;-112" dur="2.2s" repeatCount="indefinite"/>
+        </path>
+        <rect x="298" y="9" width="42" height="18" rx="9" fill="#231614" stroke="#ff7a38" stroke-opacity="0.58" stroke-width="0.8"/>
+        <text x="319" y="21" text-anchor="middle" class="modTag" fill="#ffc078">API</text>
+      </g>
+
+      <g transform="translate(800, 278)">
+        <rect width="352" height="36" rx="9" fill="#121723" stroke="#83a8ff" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="16" cy="18" r="3.4" fill="#83a8ff" filter="url(#glowIce)"><animate attributeName="opacity" values="1;0.4;1" dur="2.1s" repeatCount="indefinite"/></circle>
+        <text x="30" y="22" class="modTitle">RAG · 20+ LANG</text>
+        <g fill="#83a8ff">
+          <rect x="210" y="14" width="3.5" height="8" rx="1.7"><animate attributeName="height" values="6;18;6" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="15;9;15" dur="1.1s" repeatCount="indefinite"/></rect>
+          <rect x="218" y="11" width="3.5" height="14" rx="1.7"><animate attributeName="height" values="16;5;16" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="10;15.5;10" dur="1.3s" repeatCount="indefinite"/></rect>
+          <rect x="226" y="9" width="3.5" height="18" rx="1.7"><animate attributeName="height" values="8;20;8" dur="0.95s" repeatCount="indefinite"/><animate attributeName="y" values="14;8;14" dur="0.95s" repeatCount="indefinite"/></rect>
+          <rect x="234" y="12" width="3.5" height="12" rx="1.7"><animate attributeName="height" values="14;6;14" dur="1.25s" repeatCount="indefinite"/><animate attributeName="y" values="11;15;11" dur="1.25s" repeatCount="indefinite"/></rect>
+          <rect x="242" y="14" width="3.5" height="8" rx="1.7"><animate attributeName="height" values="5;16;5" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="15.5;10;15.5" dur="1.4s" repeatCount="indefinite"/></rect>
+          <rect x="250" y="11" width="3.5" height="14" rx="1.7"><animate attributeName="height" values="12;6;12" dur="1.15s" repeatCount="indefinite"/><animate attributeName="y" values="12;15;12" dur="1.15s" repeatCount="indefinite"/></rect>
+        </g>
+        <rect x="298" y="9" width="42" height="18" rx="9" fill="#141e33" stroke="#83a8ff" stroke-opacity="0.58" stroke-width="0.8"/>
+        <text x="319" y="21" text-anchor="middle" class="modTag" fill="#b6ceff">LLM</text>
+      </g>
+
+      <g transform="translate(800, 325)">
+        <rect width="352" height="36" rx="9" fill="#121723" stroke="#ffc078" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="16" cy="18" r="3.4" fill="#ffc078" filter="url(#glowCopper)"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
+        <text x="30" y="22" class="modTitle">ICDCN · NGDAI</text>
+        <g stroke="#ffc078" stroke-opacity="0.58" stroke-width="1">
+          <line x1="220" y1="24" x2="236" y2="11"/>
+          <line x1="236" y1="11" x2="252" y2="23"/>
+          <line x1="220" y1="24" x2="252" y2="23"/>
+        </g>
+        <circle cx="220" cy="24" r="2.8" fill="#ffc078"><animate attributeName="r" values="2.3;3.3;2.3" dur="2.0s" repeatCount="indefinite"/></circle>
+        <circle cx="236" cy="11" r="2.8" fill="#ff6a2b"><animate attributeName="r" values="3.3;2.3;3.3" dur="2.0s" repeatCount="indefinite"/></circle>
+        <circle cx="252" cy="23" r="2.8" fill="#83a8ff"/>
+        <rect x="298" y="9" width="42" height="18" rx="9" fill="#231c14" stroke="#ffc078" stroke-opacity="0.58" stroke-width="0.8"/>
+        <text x="319" y="21" text-anchor="middle" class="modTag" fill="#ffe8cc">NLP</text>
+      </g>
+
+      <g transform="translate(800, 372)">
+        <rect width="352" height="36" rx="9" fill="#121723" stroke="#c8d6f0" stroke-opacity="0.36" stroke-width="0.9"/>
+        <circle cx="16" cy="18" r="3.4" fill="#eef3fc" filter="url(#glowIce)"><animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/></circle>
+        <text x="30" y="22" class="modTitle">FULL-STACK UI</text>
+        <rect x="206" y="15.5" width="76" height="5" rx="2.5" fill="#1e2536"/>
+        <rect x="206" y="15.5" width="24" height="5" rx="2.5" fill="#b6ceff">
+          <animate attributeName="x" values="206;258;206" dur="2.6s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="298" y="9" width="42" height="18" rx="9" fill="#1a2030" stroke="#c8d6f0" stroke-opacity="0.52" stroke-width="0.8"/>
+        <text x="319" y="21" text-anchor="middle" class="modTag">WEB</text>
+      </g>
+    </g>
+
+    <!-- Corner ticks -->
+    <g stroke="#ffc078" stroke-opacity="0.44" stroke-width="1.1" fill="none">
+      <path d="M18 18h10M18 18v10"/>
+      <path d="M1182 18h-10M1182 18v10" stroke="#83a8ff"/>
+      <path d="M18 422h10M18 422v-10"/>
+      <path d="M1182 422h-10M1182 422v-10" stroke="#83a8ff"/>
+    </g>
+
+    <rect x="-260" y="-40" width="220" height="520" transform="skewX(-22)" fill="url(#glassSheen)">
+      <animate attributeName="x" values="-300;1380;1380" keyTimes="0;0.50;1" dur="8.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-260" y="0.9" width="260" height="2" fill="url(#topLaser)">
+      <animate attributeName="x" values="-260;1260;1260" keyTimes="0;0.60;1" dur="6.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="438.5" rx="24" fill="none" stroke="url(#outerRim)" stroke-width="1.25"/>
+</svg>

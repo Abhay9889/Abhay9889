@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="230" viewBox="0 0 580 230" role="img" aria-label="03 Social Media Platform">
+  <defs>
+    <clipPath id="cardClip"><rect x="0.75" y="0.75" width="578.5" height="228.5" rx="20"/></clipPath>
+    <clipPath id="screenClip"><rect x="-31" y="-55" width="62" height="110" rx="10"/></clipPath>
+    <clipPath id="photoClip"><rect x="-27" y="-20" width="54" height="40" rx="5"/></clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171624"/>
+      <stop offset="52%" stop-color="#0d0f17"/>
+      <stop offset="100%" stop-color="#090a0f"/>
+    </linearGradient>
+    <radialGradient id="stageGlow" cx="21%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#c8d6f0" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#ff6e38" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0b0c10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="volCone" x1="25%" y1="0%" x2="55%" y2="100%">
+      <stop offset="0%" stop-color="#c8d6f0" stop-opacity="0.14"/>
+      <stop offset="52%" stop-color="#ff6e38" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b0c10" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassSheenV3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#c8d6f0" stop-opacity="0.055"/>
+      <stop offset="52%" stop-color="#eef3fc" stop-opacity="0.095"/>
+      <stop offset="60%" stop-color="#ff8a4c" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rimBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef3fc" stop-opacity="0.36"/>
+      <stop offset="40%" stop-color="#c8d6f0" stop-opacity="0.24"/>
+      <stop offset="76%" stop-color="#ff6e38" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#83a8ff" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6a2b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffc078" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ff6a2b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titaniumFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8ca8"/>
+      <stop offset="28%" stop-color="#eef3fc"/>
+      <stop offset="55%" stop-color="#3c4760"/>
+      <stop offset="82%" stop-color="#90a0bd"/>
+      <stop offset="100%" stop-color="#1e2536"/>
+    </linearGradient>
+    <linearGradient id="storyRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6a2b"/>
+      <stop offset="50%" stop-color="#ffc078"/>
+      <stop offset="100%" stop-color="#83a8ff"/>
+    </linearGradient>
+    <!-- Realistic sunset/mountain scenic photo card inside app UI -->
+    <linearGradient id="sunsetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2647"/>
+      <stop offset="48%" stop-color="#7c3e44"/>
+      <stop offset="80%" stop-color="#ff7a3d"/>
+      <stop offset="100%" stop-color="#ffc98a"/>
+    </linearGradient>
+    <linearGradient id="heartGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe8cc"/>
+      <stop offset="48%" stop-color="#ff8a4c"/>
+      <stop offset="100%" stop-color="#ff5324"/>
+    </linearGradient>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252c40"/>
+      <stop offset="100%" stop-color="#131724"/>
+    </linearGradient>
+    <filter id="glowCopper" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowIce" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #eef3fc; letter-spacing: -0.02em; }
+      .desc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 400; fill: #aebcd6; }
+      .mono { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #c8d6f0; letter-spacing: 0.06em; }
+      .tag { font-family: 'SF Mono', 'Cascadia Code', Consolas, monospace; font-size: 10.5px; font-weight: 500; fill: #e2ebfa; }
+      .uiTiny { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; font-size: 5px; font-weight: 700; fill: #eef3fc; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="580" height="230" fill="url(#bgGrad)"/>
+    <rect width="580" height="230" fill="url(#stageGlow)"/>
+    <polygon points="18,0 158,0 232,230 10,230" fill="url(#volCone)">
+      <animate attributeName="opacity" values="0.76;1;0.76" dur="5.0s" repeatCount="indefinite"/>
+    </polygon>
+
+    <g stroke="#a0b4e0" stroke-opacity="0.11" stroke-width="0.7" fill="none">
+      <path d="M 16 176 L 234 176 M 24 188 L 228 188 M 34 202 L 220 202"/>
+      <path d="M 125 162 L 16 218 M 125 162 L 56 218 M 125 162 L 96 218 M 125 162 L 136 218 M 125 162 L 176 218 M 125 162 L 222 218"/>
+    </g>
+
+    <line x1="234" y1="30" x2="234" y2="200" stroke="#c8d6f0" stroke-opacity="0.10" stroke-width="1"/>
+    <rect x="-140" y="0" width="140" height="2" fill="url(#sheenGrad)"><animate attributeName="x" values="-140;600;600" keyTimes="0;0.55;1" dur="6.0s" begin="1.4s" repeatCount="indefinite"/></rect>
+
+    <g transform="translate(18, 16)">
+      <rect width="34" height="22" rx="11" fill="url(#pillBg)" stroke="#c8d6f0" stroke-opacity="0.28" stroke-width="0.9"/>
+      <text x="17" y="14.5" text-anchor="middle" class="mono">03</text>
+    </g>
+
+    <!-- 3D SCULPTURE: REALISTIC Titanium Flagship Smartphone + Live Social Stream -->
+    <g transform="translate(124, 120)">
+      <!-- Subtle WebSocket constellation ring -->
+      <ellipse cx="0" cy="6" rx="84" ry="26" fill="none" stroke="#c8d6f0" stroke-opacity="0.16" stroke-width="0.9"/>
+
+      <!-- Curved dashed WebSocket arcs with racing packet beads -->
+      <path d="M 0 -4 Q -46 -40 -76 -26" fill="none" stroke="#ff7a3d" stroke-opacity="0.54" stroke-width="1.15" stroke-dasharray="3 3"/>
+      <path d="M 0 -4 Q 46 -40 76 -20" fill="none" stroke="#83a8ff" stroke-opacity="0.54" stroke-width="1.15" stroke-dasharray="3 3"/>
+      <path d="M 0 18 Q 48 44 74 34" fill="none" stroke="#ff9658" stroke-opacity="0.54" stroke-width="1.15" stroke-dasharray="3 3"/>
+      <circle r="2.4" fill="#ffc078" filter="url(#glowCopper)"><animateMotion path="M -76 -26 Q -46 -40 0 -4" dur="2.0s" repeatCount="indefinite"/></circle>
+      <circle r="2.3" fill="#b6ceff" filter="url(#glowIce)"><animateMotion path="M 0 -4 Q 46 -40 76 -20" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle r="2.4" fill="#ff6a2b" filter="url(#glowCopper)"><animateMotion path="M 0 18 Q 48 44 74 34" dur="2.1s" repeatCount="indefinite"/></circle>
+
+      <!-- Glossy Orbiting Avatar Satellites -->
+      <g transform="translate(-76, -26)">
+        <animateTransform attributeName="transform" type="translate" values="-76,-29;-76,-23;-76,-29" dur="3.9s" repeatCount="indefinite"/>
+        <circle r="12.5" fill="#141a29" stroke="url(#storyRing)" stroke-width="1.5"/>
+        <circle cx="0" cy="-2.6" r="3.4" fill="#eef3fc"/>
+        <path d="M -6.2 7 A 6.2 6.2 0 0 1 6.2 7" fill="#c8d6f0" opacity="0.82"/>
+        <circle cx="9" cy="-9" r="2.6" fill="#ff6a2b" filter="url(#glowCopper)"/>
+      </g>
+      <g transform="translate(76, -20)">
+        <animateTransform attributeName="transform" type="translate" values="76,-23;76,-17;76,-23" dur="4.5s" repeatCount="indefinite"/>
+        <circle r="12" fill="#141a29" stroke="#83a8ff" stroke-width="1.4"/>
+        <circle cx="0" cy="-2.4" r="3.2" fill="#eef3fc"/>
+        <path d="M -5.8 6.5 A 5.8 5.8 0 0 1 5.8 6.5" fill="#c8d6f0" opacity="0.82"/>
+        <circle cx="8.5" cy="-8.5" r="2.3" fill="#83a8ff"/>
+      </g>
+      <g transform="translate(74, 34)">
+        <animateTransform attributeName="transform" type="translate" values="74,31;74,37;74,31" dur="3.7s" repeatCount="indefinite"/>
+        <circle r="11" fill="#141a29" stroke="url(#storyRing)" stroke-width="1.4"/>
+        <circle cx="0" cy="-2" r="2.9" fill="#eef3fc"/>
+        <path d="M -5.4 6 A 5.4 5.4 0 0 1 5.4 6" fill="#c8d6f0" opacity="0.8"/>
+      </g>
+
+      <!-- Floating glowing hearts, comment bubbles & notifications rising off the screen -->
+      <g>
+        <!-- Heart 1 rising -->
+        <g transform="translate(-40, -10)" opacity="0">
+          <animateTransform attributeName="transform" type="translate" values="-36,4;-48,-46;-42,-78" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;1;0" dur="3.2s" repeatCount="indefinite"/>
+          <path d="M 0 5 C -8 -1 -3.5 -7 0 -3 C 3.5 -7 8 -1 0 5 Z" fill="url(#heartGrad)" filter="url(#glowCopper)"/>
+        </g>
+        <!-- Heart 2 rising -->
+        <g transform="translate(38, -6)" opacity="0">
+          <animateTransform attributeName="transform" type="translate" values="34,12;46,-36;40,-72" dur="3.7s" begin="-1.5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.95;0" dur="3.7s" begin="-1.5s" repeatCount="indefinite"/>
+          <path d="M 0 4.2 C -7 -1 -3 -6 0 -2.4 C 3 -6 7 -1 0 4.2 Z" fill="#ffc078" filter="url(#glowCopper)"/>
+        </g>
+        <!-- Notification pill bubble rising -->
+        <g transform="translate(-48, 20)" opacity="0">
+          <animateTransform attributeName="transform" type="translate" values="-46,24;-56,-18;-52,-42" dur="4.2s" begin="-0.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.95;0" dur="4.2s" begin="-0.8s" repeatCount="indefinite"/>
+          <rect x="-11" y="-6.5" width="22" height="13" rx="6.5" fill="#ff6a2b" stroke="#ffe8cc" stroke-width="0.6"/>
+          <text x="0" y="2.2" text-anchor="middle" class="uiTiny">+12</text>
+        </g>
+        <!-- Mini comment bubble rising -->
+        <g transform="translate(46, 12)" opacity="0">
+          <animateTransform attributeName="transform" type="translate" values="42,16;52,-26;46,-54" dur="4.5s" begin="-2.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0.92;0" dur="4.5s" begin="-2.2s" repeatCount="indefinite"/>
+          <rect x="-8" y="-6" width="16" height="11" rx="4" fill="#182238" stroke="#83a8ff" stroke-width="0.8"/>
+          <circle cx="-3" cy="-0.5" r="1" fill="#eef3fc"/>
+          <circle cx="0" cy="-0.5" r="1" fill="#eef3fc"/>
+          <circle cx="3" cy="-0.5" r="1" fill="#eef3fc"/>
+        </g>
+      </g>
+
+      <!-- REALISTIC Titanium Flagship Smartphone Chassis -->
+      <g transform="rotate(-6)">
+        <animateTransform attributeName="transform" type="rotate" values="-7;-4;-7" dur="5.8s" repeatCount="indefinite"/>
+        <!-- Extruded side depth rim & side action button -->
+        <rect x="-32" y="-58" width="68" height="116" rx="14" fill="#0d111a"/>
+        <rect x="35" y="-22" width="2.2" height="18" rx="1" fill="#7c8ca8"/>
+        <rect x="-37.2" y="-28" width="2.2" height="11" rx="1" fill="#7c8ca8"/>
+        <rect x="-37.2" y="-12" width="2.2" height="11" rx="1" fill="#7c8ca8"/>
+        <!-- Brushed-titanium flagship bezel -->
+        <rect x="-35" y="-59" width="70" height="118" rx="14" fill="url(#titaniumFrame)"/>
+        <rect x="-33" y="-57" width="66" height="114" rx="12.5" fill="#080a10"/>
+
+        <!-- Screen Display Clip -->
+        <g clip-path="url(#screenClip)">
+          <rect x="-31" y="-55" width="62" height="110" fill="#0d111c"/>
+          <!-- App header + Live WebSocket dot -->
+          <text x="-26" y="-40" class="uiTiny" font-size="5.5" letter-spacing="0.4">PULSE</text>
+          <circle cx="24" cy="-42" r="2.1" fill="#ff6a2b" filter="url(#glowCopper)"><animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+
+          <!-- Spinning Story Avatar Ring Row -->
+          <g transform="translate(-19, -29)">
+            <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/><circle r="6.2" fill="none" stroke="url(#storyRing)" stroke-width="1.3"/></g>
+            <circle r="4.8" fill="#1e273d"/><circle cx="0" cy="-1" r="1.6" fill="#eef3fc"/>
+          </g>
+          <g transform="translate(-5, -29)">
+            <g><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="4.5s" repeatCount="indefinite"/><circle r="6.2" fill="none" stroke="url(#storyRing)" stroke-width="1.3"/></g>
+            <circle r="4.8" fill="#231d33"/><circle cx="0" cy="-1" r="1.6" fill="#ffc078"/>
+          </g>
+          <g transform="translate(9, -29)">
+            <circle r="6.0" fill="none" stroke="#83a8ff" stroke-opacity="0.7" stroke-width="1.1"/>
+            <circle r="4.8" fill="#1b263c"/><circle cx="0" cy="-1" r="1.6" fill="#b6ceff"/>
+          </g>
+          <g transform="translate(23, -29)">
+            <circle r="6.0" fill="none" stroke="#c8d6f0" stroke-opacity="0.45" stroke-width="1.1"/>
+            <circle r="4.8" fill="#1b2234"/><circle cx="0" cy="-1" r="1.6" fill="#c8d6f0"/>
+          </g>
+
+          <!-- Crisp Scenic Sunset / Mountain Miniature Photo Card -->
+          <g clip-path="url(#photoClip)">
+            <rect x="-27" y="-20" width="54" height="40" fill="url(#sunsetSky)"/>
+            <!-- Glowing sunset orb -->
+            <circle cx="8" cy="1" r="8" fill="#ffe8cc" opacity="0.92"/>
+            <!-- Layered mountain silhouettes -->
+            <polygon points="-28,20 -12,-2 6,16 20,2 28,20" fill="#2c1d32" opacity="0.88"/>
+            <polygon points="-28,20 -18,5 -2,20" fill="#14111f"/>
+            <polygon points="4,20 18,4 28,20" fill="#14111f"/>
+          </g>
+          <rect x="-27" y="-20" width="54" height="40" rx="5" fill="none" stroke="#eef3fc" stroke-opacity="0.22" stroke-width="0.6"/>
+
+          <!-- Mini action bar: Heart, Comment, Share, Bookmark -->
+          <g transform="translate(-25, 27)">
+            <path d="M 3 5 C -2 0 1 -3.5 3 -1 C 5 -3.5 8 0 3 5 Z" fill="#ff6a2b">
+              <animateTransform attributeName="transform" type="scale" values="1;1.2;1" dur="1.8s" repeatCount="indefinite"/>
+            </path>
+            <circle cx="14" cy="1.5" r="3" fill="none" stroke="#c8d6f0" stroke-width="0.9"/>
+            <path d="M 23 0 L 28 0 L 25.5 4.2 Z" fill="none" stroke="#c8d6f0" stroke-width="0.9" stroke-linejoin="round"/>
+            <path d="M 48 -1.5 L 52 -1.5 L 52 4.5 L 50 2.5 L 48 4.5 Z" fill="none" stroke="#ffc078" stroke-width="0.85"/>
+          </g>
+
+          <!-- Caption & live engagement shimmer lines -->
+          <rect x="-26" y="36" width="32" height="2.6" rx="1.3" fill="#eef3fc" opacity="0.82"/>
+          <rect x="-26" y="42" width="44" height="2.2" rx="1.1" fill="#83a8ff" opacity="0.46"/>
+          <rect x="-26" y="48" width="24" height="2.2" rx="1.1" fill="#c8d6f0" opacity="0.32"/>
+
+          <!-- Dynamic Island Notch with glowing camera lens dot -->
+          <rect x="-11" y="-52" width="22" height="6.2" rx="3.1" fill="#020306"/>
+          <circle cx="6.2" cy="-48.9" r="1.5" fill="#183254"/>
+          <circle cx="6.2" cy="-48.9" r="0.7" fill="#8ae2ff"/>
+
+          <!-- Bevel glass edge diagonal reflection -->
+          <polygon points="-32,-56 -8,-56 -32,10" fill="#ffffff" opacity="0.065"/>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(254, 0)">
+      <text x="0" y="54" class="mono" fill="#83a8ff" opacity="0.92">FULL-STACK / REALTIME</text>
+      <circle cx="152" cy="50.5" r="2.2" fill="#ff6a2b"><animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/></circle>
+      <text x="0" y="88" class="title">Social Media Platform<tspan fill="#ff8a4c" dx="7">↗</tspan></text>
+      <text x="0" y="120" class="desc">Full-stack Instagram/X clone with auth, stories,</text>
+      <text x="0" y="139" class="desc">live feed, DMs &amp; real-time WebSockets.</text>
+      <g transform="translate(0, 165)">
+        <!-- 1. SPRING BOOT (real icons/springboot.svg + expanding emerald boot pulse) -->
+        <g>
+          <rect width="112" height="30" rx="15" fill="url(#pillBg)" stroke="#80d941" stroke-opacity="0.48" stroke-width="1"/>
+          <g transform="translate(17, 15)">
+            <circle r="6" fill="none" stroke="#80d941" stroke-width="1">
+              <animate attributeName="r" values="6;11.5" dur="2.2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
+            </circle>
+            <g transform="translate(-8.6, -8.6) scale(0.72)">
+              <path fill="#80d941" d="m23.693 10.7058-4.73-8.1844c-.4094-.7106-1.4166-1.2942-2.2402-1.2942H7.2725c-.819 0-1.8308.5836-2.2402 1.2942L.307 10.7058c-.4095.7106-.4095 1.873 0 2.5837l4.7252 8.189c.4094.7107 1.4166 1.2943 2.2402 1.2943h9.455c.819 0 1.826-.5836 2.2402-1.2942l4.7252-8.189c.4095-.7107.4095-1.8732 0-2.5838zM10.9763 5.7547c0-.5365.4377-.9742.9742-.9742s.9742.4377.9742.9742v5.8217c0 .5366-.4377.9742-.9742.9742s-.9742-.4376-.9742-.9742zm.9742 12.4294c-3.6427 0-6.6077-2.965-6.6077-6.6077.0047-2.0896.993-4.0521 2.6685-5.304a.8657.8657 0 0 1 1.2142.1788.8657.8657 0 0 1-.1788 1.2143c-2.1602 1.6048-2.612 4.6592-1.0072 6.8194 1.6049 2.1603 4.6593 2.612 6.8195 1.0072 1.2378-.9177 1.9673-2.372 1.9673-3.9157a4.8972 4.8972 0 0 0-1.9861-3.925c-.386-.2824-.466-.8284-.1836-1.2143.2824-.386.8283-.466 1.2143-.1835 1.6895 1.2471 2.6826 3.2238 2.6873 5.3228 0 3.6474-2.965 6.6077-6.6077 6.6077z"/>
+            </g>
+          </g>
+          <text x="31" y="18.6" class="tag">Spring Boot</text>
+        </g>
+
+        <!-- 2. REACT (real icons/react.svg vector spinning smoothly + pulsing core) -->
+        <g transform="translate(119, 0)">
+          <rect width="78" height="30" rx="15" fill="url(#pillBg)" stroke="#61dafb" stroke-opacity="0.48" stroke-width="1"/>
+          <g transform="translate(17, 15)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+              <g transform="translate(-8.96, -8.96) scale(0.14)">
+                <path fill="#61DAFB" d="M107.3 45.2c-2.2-.8-4.5-1.6-6.9-2.3.6-2.4 1.1-4.8 1.5-7.1 2.1-13.2-.2-22.5-6.6-26.1-1.9-1.1-4-1.6-6.4-1.6-7 0-15.9 5.2-24.9 13.9-9-8.7-17.9-13.9-24.9-13.9-2.4 0-4.5.5-6.4 1.6-6.4 3.7-8.7 13-6.6 26.1.4 2.3.9 4.7 1.5 7.1-2.4.7-4.7 1.4-6.9 2.3C8.2 50 1.4 56.6 1.4 64s6.9 14 19.3 18.8c2.2.8 4.5 1.6 6.9 2.3-.6 2.4-1.1 4.8-1.5 7.1-2.1 13.2.2 22.5 6.6 26.1 1.9 1.1 4 1.6 6.4 1.6 7.1 0 16-5.2 24.9-13.9 9 8.7 17.9 13.9 24.9 13.9 2.4 0 4.5-.5 6.4-1.6 6.4-3.7 8.7-13 6.6-26.1-.4-2.3-.9-4.7-1.5-7.1 2.4-.7 4.7-1.4 6.9-2.3 12.5-4.8 19.3-11.4 19.3-18.8s-6.8-14-19.3-18.8zM92.5 14.7c4.1 2.4 5.5 9.8 3.8 20.3-.3 2.1-.8 4.3-1.4 6.6-5.2-1.2-10.7-2-16.5-2.5-3.4-4.8-6.9-9.1-10.4-13 7.4-7.3 14.9-12.3 21-12.3 1.3 0 2.5.3 3.5.9zM81.3 74c-1.8 3.2-3.9 6.4-6.1 9.6-3.7.3-7.4.4-11.2.4-3.9 0-7.6-.1-11.2-.4-2.2-3.2-4.2-6.4-6-9.6-1.9-3.3-3.7-6.7-5.3-10 1.6-3.3 3.4-6.7 5.3-10 1.8-3.2 3.9-6.4 6.1-9.6 3.7-.3 7.4-.4 11.2-.4 3.9 0 7.6.1 11.2.4 2.2 3.2 4.2 6.4 6 9.6 1.9 3.3 3.7 6.7 5.3 10-1.7 3.3-3.4 6.6-5.3 10zm8.3-3.3c1.5 3.5 2.7 6.9 3.8 10.3-3.4.8-7 1.4-10.8 1.9 1.2-1.9 2.5-3.9 3.6-6 1.2-2.1 2.3-4.2 3.4-6.2zM64 97.8c-2.4-2.6-4.7-5.4-6.9-8.3 2.3.1 4.6.2 6.9.2 2.3 0 4.6-.1 6.9-.2-2.2 2.9-4.5 5.7-6.9 8.3zm-18.6-15c-3.8-.5-7.4-1.1-10.8-1.9 1.1-3.3 2.3-6.8 3.8-10.3 1.1 2 2.2 4.1 3.4 6.1 1.2 2.2 2.4 4.1 3.6 6.1zm-7-25.5c-1.5-3.5-2.7-6.9-3.8-10.3 3.4-.8 7-1.4 10.8-1.9-1.2 1.9-2.5 3.9-3.6 6-1.2 2.1-2.3 4.2-3.4 6.2zM64 30.2c2.4 2.6 4.7 5.4 6.9 8.3-2.3-.1-4.6-.2-6.9-.2-2.3 0-4.6.1-6.9.2 2.2-2.9 4.5-5.7 6.9-8.3zm22.2 21l-3.6-6c3.8.5 7.4 1.1 10.8 1.9-1.1 3.3-2.3 6.8-3.8 10.3-1.1-2.1-2.2-4.2-3.4-6.2zM31.7 35c-1.7-10.5-.3-17.9 3.8-20.3 1-.6 2.2-.9 3.5-.9 6 0 13.5 4.9 21 12.3-3.5 3.8-7 8.2-10.4 13-5.8.5-11.3 1.4-16.5 2.5-.6-2.3-1-4.5-1.4-6.6zM7 64c0-4.7 5.7-9.7 15.7-13.4 2-.8 4.2-1.5 6.4-2.1 1.6 5 3.6 10.3 6 15.6-2.4 5.3-4.5 10.5-6 15.5C15.3 75.6 7 69.6 7 64zm28.5 49.3c-4.1-2.4-5.5-9.8-3.8-20.3.3-2.1.8-4.3 1.4-6.6 5.2 1.2 10.7 2 16.5 2.5 3.4 4.8 6.9 9.1 10.4 13-7.4 7.3-14.9 12.3-21 12.3-1.3 0-2.5-.3-3.5-.9zM96.3 93c1.7 10.5.3 17.9-3.8 20.3-1 .6-2.2.9-3.5.9-6 0-13.5-4.9-21-12.3 3.5-3.8 7-8.2 10.4-13 5.8-.5 11.3-1.4 16.5-2.5.6 2.3 1 4.5 1.4 6.6zm9-15.6c-2 .8-4.2 1.5-6.4 2.1-1.6-5-3.6-10.3-6-15.6 2.4-5.3 4.5-10.5 6-15.5 13.8 4 22.1 10 22.1 15.6 0 4.7-5.8 9.7-15.7 13.4z"/>
+              </g>
+            </g>
+            <circle r="1.9" fill="#eefaff"><animate attributeName="r" values="1.5;2.5;1.5" dur="1.8s" repeatCount="indefinite"/></circle>
+          </g>
+          <text x="31" y="18.6" class="tag">React</text>
+        </g>
+
+        <!-- 3. WEBSOCKET (bi-directional arrows with glowing copper/cyan zipping packets) -->
+        <g transform="translate(204, 0)">
+          <rect width="102" height="30" rx="15" fill="url(#pillBg)" stroke="#ffc078" stroke-opacity="0.48" stroke-width="1"/>
+          <g transform="translate(17, 15)">
+            <path d="M -8 -2.8 H 6 M 3.2 -5.4 L 6.4 -2.8 L 3.2 -0.2" fill="none" stroke="#ff9658" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 8 2.8 H -6 M -3.2 0.2 L -6.4 2.8 L -3.2 5.4" fill="none" stroke="#83a8ff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle r="1.6" fill="#ffe8cc"><animateMotion path="M -8 -2.8 H 6" dur="1.3s" repeatCount="indefinite"/></circle>
+            <circle r="1.6" fill="#b6ceff"><animateMotion path="M 8 2.8 H -6" dur="1.3s" begin="-0.65s" repeatCount="indefinite"/></circle>
+          </g>
+          <text x="31" y="18.6" class="tag">WebSocket</text>
+        </g>
+      </g>
+    </g>
+
+    <g stroke="#c8d6f0" stroke-opacity="0.36" stroke-width="0.95" fill="none"><path d="M562 12h6M568 12v6"/><path d="M12 212v6M12 218h6" stroke="#83a8ff"/><path d="M562 218h6M568 218v-6" stroke="#ff6e38"/></g>
+    <rect x="-190" y="-20" width="130" height="270" transform="skewX(-22)" fill="url(#glassSheenV3)"><animate attributeName="x" values="-220;760;760" keyTimes="0;0.34;1" dur="8.4s" begin="2.8s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="0.75" y="0.75" width="578.5" height="228.5" rx="20" fill="none" stroke="url(#rimBorder)" stroke-width="1.2"/>
+</svg>
